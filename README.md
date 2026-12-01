@@ -1,16 +1,17 @@
-## Hi there 👋
+### 박주영 · 인하대학교 인공지능공학과
 
-<!--
-**window7458/window7458** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+컴퓨터 비전 모델을 실제로 쓰이는 서비스까지 붙이는 일을 주로 합니다.
 
-Here are some ideas to get you started:
+#### Projects
+| 프로젝트 | 내용 | 기술 |
+|---|---|---|
+| [**SayEye**](https://github.com/window7458/sayeye) · [앱](https://github.com/window7458/pedapp) | 시각장애인 보행 보조 AI. 스마트폰 영상으로 다가오는 위험을 먼저 소리로 알림 (캡스톤, 2026) | YOLO11 · FastAPI · WebSocket · Cloud Run GPU |
+| [inha-worldmodel](https://github.com/window7458/inha-worldmodel) | 행동 조건 로봇 영상 생성 · INHA AI Challenge | Cosmos-Predict2.5 · LoRA |
+| [smishing-guard-api](https://github.com/window7458/smishing-guard-api) | 스미싱 문자 분석 서비스 백엔드 · 프론트 연동 (2026) | FastAPI · React · Docker |
+| [dacon-ai-text-detection](https://github.com/window7458/dacon-ai-text-detection) | AI 생성 텍스트 문단 단위 판별, F1 0.925 (데이콘, 2025) | KoBERT · KoRoBERTa · XGBoost · LightGBM |
+| [inha-lms-assistant](https://github.com/window7458/inha-lms-assistant) | LMS 과제 · 웹강 마감을 모아 캘린더로 보내는 도우미 (2024) | Streamlit · Selenium · Google Calendar API |
+| [inha-studyroom-hackathon](https://github.com/window7458/inha-studyroom-hackathon) | 스터디룸 이용 현황 · PIN 출입 확인 (교내 해커톤, 2024) | Flask · Socket.IO · React |
+| [wordwordwordword](https://github.com/window7458/wordwordwordword) | 과외 학생용 영어 단어 시험 웹앱 | Firebase · JavaScript |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Stack
+Python · PyTorch · Ultralytics YOLO · Hugging Face · FastAPI · Flask · React · Docker · Google Cloud Run
