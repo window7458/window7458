@@ -7,7 +7,7 @@
 #### Projects
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
-| [SayEye](https://github.com/window7458/sayeye) | 시각장애인 보행 보조 AI. 스마트폰 영상에서 다가오는 위험을 먼저 음성으로 알림 (캡스톤, 2026). **위험 판단 트리거 파트 담당**: 카메라 높이·보행 속도 기반 지면 히트박스, 접근·이탈 판정, 신호등 변화 감지, 자이로 보정. 경고 Recall 0.833 | YOLO11, FastAPI, WebSocket, Cloud Run GPU |
+| [SayEye](https://github.com/window7458/sayeye) | 시각장애인 보행 보조 AI. 스마트폰 영상에서 다가오는 위험을 먼저 음성으로 알림 (캡스톤, 2026). **VLM 연결 외 전반 담당**: YOLO11n-seg 10클래스 데이터 구축·학습(mAP50 0.361→0.473), 지면 히트박스 위험 판단 트리거(경고 Recall 0.833), 자이로·가속도 센서 융합, FastAPI·WebSocket 서버와 보행자·보호자 PWA, 음성 명령·TTS, 길 안내·버스·지하철 연동, Cloud Run GPU 배포 | YOLO11, FastAPI, WebSocket, Cloud Run GPU |
 | [realcolon-sam2-polyp](https://github.com/window7458/realcolon-sam2-polyp) | 대장내시경 전체 시술 영상의 용종 추적·개수 세기. 재등장 재프롬프트와 SAMURAI로 성공률 4.3배 (2026) | SAM2, SAMURAI, YOLO11 |
 | [inha-worldmodel](https://github.com/window7458/inha-worldmodel) | 행동 조건 로봇 영상 생성 (INHA AI Challenge, 2026) | Cosmos-Predict2.5, LoRA |
 | [smishing-guard-api](https://github.com/window7458/smishing-guard-api) | 스미싱 문자 분석 서비스 백엔드와 프론트 연동 (2026) | FastAPI, React, Docker |
