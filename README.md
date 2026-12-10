@@ -13,6 +13,7 @@
 | [smishing-guard-api](https://github.com/window7458/smishing-guard-api) | 스미싱 문자 분석 서비스 백엔드와 프론트 연동 (2026) | FastAPI, React, Docker |
 | [gongbuhaera](https://github.com/window7458/gongbuhaera) | 영어 과외 학생용 학습 PWA. 스트릭·리그 게임화, 발음 평가, 푸시 알림 (2026) | Firebase, JavaScript, Azure Speech |
 | [dacon-ai-text-detection](https://github.com/window7458/dacon-ai-text-detection) | AI 생성 텍스트 문단 단위 판별, F1 0.925 (데이콘, 2025) | KoBERT, KoRoBERTa, XGBoost, LightGBM |
+| [Petorial](https://github.com/window7458/Petorial) | 반려견 입양 전 미리 키워 보기와 입양 후 생활 가이드 앱 (팀 프로젝트, 기획 중, 2026) | 기획 단계 |
 | [inha-lms-assistant](https://github.com/window7458/inha-lms-assistant) | LMS 과제·웹강 마감을 모아 캘린더로 보내는 도우미 (2024) | Streamlit, Selenium, Google Calendar API |
 | [inha-studyroom-hackathon](https://github.com/window7458/inha-studyroom-hackathon) | 스터디룸 이용 현황과 PIN 출입 확인 (교내 해커톤, 2024) | Flask, Socket.IO, React |
 
