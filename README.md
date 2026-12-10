@@ -2,7 +2,7 @@
 
 컴퓨터 비전 모델을 실제 서비스까지 연결하는 작업을 주로 함.
 
-[LinkedIn](https://www.linkedin.com/in/%EC%A3%BC%EC%98%81-%EB%B0%95-b15335453/)
+[LinkedIn](https://www.linkedin.com/in/juyoung-park-b15335453/)
 
 #### Projects
 | 프로젝트 | 내용 | 기술 |
