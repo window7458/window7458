@@ -7,7 +7,7 @@
 #### Projects
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
-| [SayEye](https://github.com/window7458/sayeye) | 시각장애인 보행 보조 AI. 스마트폰 영상에서 다가오는 위험을 먼저 음성으로 알림 (캡스톤, 2026) | YOLO11, FastAPI, WebSocket, Cloud Run GPU |
+| [SayEye](https://github.com/window7458/sayeye) | 시각장애인 보행 보조 AI. 스마트폰 영상에서 다가오는 위험을 먼저 음성으로 알림 (캡스톤, 2026). **위험 판단 트리거 파트 담당**: 카메라 높이·보행 속도 기반 지면 히트박스, 접근·이탈 판정, 신호등 변화 감지, 자이로 보정. 경고 Recall 0.833 | YOLO11, FastAPI, WebSocket, Cloud Run GPU |
 | [realcolon-sam2-polyp](https://github.com/window7458/realcolon-sam2-polyp) | 대장내시경 전체 시술 영상의 용종 추적·개수 세기. 재등장 재프롬프트와 SAMURAI로 성공률 4.3배 (2026) | SAM2, SAMURAI, YOLO11 |
 | [inha-worldmodel](https://github.com/window7458/inha-worldmodel) | 행동 조건 로봇 영상 생성 (INHA AI Challenge, 2026) | Cosmos-Predict2.5, LoRA |
 | [smishing-guard-api](https://github.com/window7458/smishing-guard-api) | 스미싱 문자 분석 서비스 백엔드와 프론트 연동 (2026) | FastAPI, React, Docker |
@@ -17,4 +17,4 @@
 | [inha-studyroom-hackathon](https://github.com/window7458/inha-studyroom-hackathon) | 스터디룸 이용 현황과 PIN 출입 확인 (교내 해커톤, 2024) | Flask, Socket.IO, React |
 
 #### Stack
-Python, PyTorch, Ultralytics YOLO, Hugging Face, FastAPI, Flask, React, Docker, Google Cloud Run
+Computer Vision (Object Detection, Instance Segmentation, Object Tracking), Python, PyTorch, Ultralytics YOLO, Hugging Face, FastAPI, Flask, React, Docker, Google Cloud Run
